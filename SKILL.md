@@ -1,6 +1,6 @@
 ---
 name: humanize-writing
-description: Makes any writing — chat replies, essays, emails, reports, docs, fiction — read as human-authored instead of AI-generated, and (for reports/guidance/docs) in plain, clear GOV.UK/GDS house style. Targets the structural/decision-level patterns that give AI writing away, not just banned words. Use whenever output should sound human, natural, original, avoid reading as AI-generated, or needs to be plain-English and accessible.
+description: Makes any writing — chat replies, essays, emails, reports, docs, fiction — read as human-authored instead of AI-generated, and (for reports/guidance/docs) in plain, clear GOV.UK/GDS house style. Targets the structural, rhythmic and decision-level patterns that give AI writing away — uniform sentence length, walls of text, stacked adjectives, "it's not X, it's Y" — not just banned words. Use whenever output should sound human, natural, original, avoid reading as AI-generated, or needs to be plain-English and accessible.
 user-invocable: true
 argument-hint: "[target]"
 ---
@@ -24,7 +24,24 @@ AI writing gives itself away less through word choice and more through the *shap
 
 ## Surface tells — cut these regardless
 
-Em dash as default punctuation, "delve," "tapestry," "boundaries," "testament to," "it's not just X, it's Y," rule-of-three lists, stacked hedges, "in today's fast-paced world," corporate-speak ("leverage," "unlock," "robust," "ecosystem").
+Em dash as default punctuation, "delve," "tapestry," "boundaries," "testament to," rule-of-three lists, stacked hedges, "in today's fast-paced world," corporate-speak ("leverage," "unlock," "robust," "ecosystem").
+
+## Rhythm and texture — the tells that survive a word swap
+
+These are what's left after you've cut every word on the banned list. They live in sentence shape and page mass, not vocabulary, so a find-and-replace pass never touches them. Apply this section always, like the house-style one — it isn't part of the flip-3-or-4 budget below.
+
+| Default to avoid | Do instead |
+|---|---|
+| Negation-parallelism as the default move: "it's not X, it's Y," "this isn't about X — it's about Y," "not only X, but Y" | Assert Y on its own. Only set up an X to knock down when a real reader actually believes X |
+| Every sentence in a paragraph landing at about the same length | Vary hard. Put a four-word sentence after a thirty-word one. Fragments are allowed |
+| Every paragraph the same size, four even lines each, all the way down the page | Let length follow the idea. A one-sentence paragraph is a legitimate paragraph |
+| Walls of text — paragraphs past roughly 150 words or 8 lines | Break them up. If you can't find a break, the paragraph holds more than one idea: split it there |
+| Adjectives stacked before a noun ("a robust, scalable, modern solution") | One adjective, or none. Keep the load-bearing one, cut the rest |
+| An intensifier on every noun: comprehensive, seamless, powerful, critical, significant, crucial | Most nouns need no adjective. Delete it; if the sentence still means what it meant, it stays deleted |
+| The same adjective or verb reused every few sentences because it's the first one that comes to mind | Notice the repeat and either vary it or cut the second use |
+| Restating a point in fresh paint one paragraph later | Say it once |
+
+**Measurable check.** Take a paragraph and count the words in each sentence. Human prose scatters: 6, 24, 11, 3, 17. AI prose clusters: 18, 20, 17, 19. If the gap between your longest and shortest sentence is under about 8 words, the rhythm gives you away and no vocabulary fix will cover it.
 
 ## For fiction / narrative specifically
 
@@ -85,8 +102,15 @@ Use this section (GOV.UK/GDS content design house style) whenever the piece is a
 6. How is the opening move made — generic framing, or straight into the specific thing?
 7. Any named real reference (book, source, number, name)? Quote it, or note it's vague.
 8. Name the one specific, atypical choice in this piece a "safe" version wouldn't make. If you can't, that's the flag.
-9. *(reports/guidance only)* Is the single most important thing first? Any bold/italic emphasis, jargon, Latin abbreviations, or marketing language left in? Anything not sentence case?
+9. Pick two paragraphs. Count the words in each sentence and write out the numbers. What's the gap between longest and shortest? Under 8 means flat.
+10. How long is the longest paragraph, in words? Over 150 means break it up.
+11. Find every noun carrying two or more adjectives. Quote them, or say "none."
+12. Any "not X, it's Y" / "isn't just" / "not only ... but" constructions? Quote them, or say "none."
+13. Which adjective or verb did you reuse most? Quote both uses.
+14. *(reports/guidance only)* Is the single most important thing first? Any bold/italic emphasis, jargon, Latin abbreviations, or marketing language left in? Anything not sentence case?
 
 ## How many to flip
 
-For the human-vs-AI checklist: flip 3–4, chosen by what the piece actually supports. Hitting every marker at once is its own tell — a piece that's uniformly "human-coded" reads as try-hard, not human. The plain-English/house-style section is different — apply all of it, all the time, when the piece is a report/guidance/doc.
+For the human-vs-AI checklist: flip 3–4, chosen by what the piece actually supports. Hitting every marker at once is its own tell — a piece that's uniformly "human-coded" reads as try-hard, not human.
+
+Two sections are exempt from that budget and apply in full, every time: rhythm and texture, and (for reports/guidance/docs) plain English and house style. Varied sentence length and unstacked adjectives are how normal prose already behaves — there's no such thing as overdoing them.
