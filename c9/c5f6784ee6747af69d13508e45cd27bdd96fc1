@@ -1,0 +1,29 @@
+.gitignore
+  s_d59b3856460960::t_5f33dd68384b3b 1
+SKILL.md
+  s_99c6de43760e41::t_9b29d1d468f1fe 1-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "c9c5f6784ee6747af69d13508e45cd27bdd96fc1",
+  "prompts": {},
+  "sessions": {
+    "s_99c6de43760e41": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6703cb02-e9be-4981-9803-61642b43cdc9",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "dumko2001 <dumko.raj@gmail.com>"
+    },
+    "s_d59b3856460960": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "acdd13bc-8654-4744-ac1e-c3696a966de1",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "dumko2001 <dumko.raj@gmail.com>"
+    }
+  }
+}
